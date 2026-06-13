@@ -5,7 +5,7 @@ import json
 
 # Load the variables from your .env file
 load_dotenv() 
-env_path = 'h/f.env'
+env_path = 'backend/f.env'
 
 # Load the environment variables
 load_dotenv(dotenv_path=env_path)
@@ -19,7 +19,7 @@ response = requests.post(
     "Content-Type": "application/json",
   },
   data=json.dumps({
-    "model": "google/gemma-4-26b-a4b-it:free",
+    "model": "openai/gpt-oss-120b:free",
     "messages": [
         {
           "role": "user",

@@ -1,17 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My JavaScript Frontend</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI Math Tutor</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="card">
-        <h1 id="heading">Hello World</h1>
-        <button id="actionBtn">Click Me</button>
-    </div>
 
-    <!-- Link your JS file right before the closing body tag -->
-    <script src="app.js"></script>
+<body>
+
+    <div id="root"></div>
+
+    <!-- React + Babel (for quick local development) -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel" src="app.jsx"></script>
+
 </body>
+
+</html>

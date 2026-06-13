@@ -7,7 +7,7 @@ function App() {
   const [tab, setTab] = useState("solve");
   return (
     <div className="container">
-      <h1>AI Math Tutor</h1>
+      <h1>Math Tutor</h1>
       <nav className="nav">
         <button onClick={() => setTab("solve")} className={tab === "solve" ? "active" : ""}>Solve Question</button>
         <button onClick={() => setTab("practice")} className={tab === "practice" ? "active" : ""}>Practice</button>

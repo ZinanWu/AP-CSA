@@ -66,16 +66,37 @@ def solve():
                 return jsonify({"answer": f"Local solver failed: {e}. Please set OPENROUTER_API_KEY."}), 500
 
     prompt = f"""
-    Solve the following math problem.
+Solve this math problem.
 
-    Show:
-    1. Steps
-    2. Explanation
-    3. Final Answer
+Return ONLY plain text.
 
-    Problem:
-    {question}
-    """
+Format exactly:
+
+STEPS:
+1. ...
+2. ...
+
+EXPLANATION:
+...
+
+FINAL ANSWER:
+...
+
+Do not use:
+- Markdown
+- **
+- #
+- Tables
+- LaTeX
+- \\(
+- \\)
+- \\[
+- \\]
+- \\boxed
+
+Problem:
+{question}
+"""
 
     answer = ask_ai(prompt)
 
@@ -98,19 +119,29 @@ def generate():
                 return jsonify({"error": "Server misconfigured: missing OPENROUTER_API_KEY"}), 500
 
         prompt = f"""
-        Create {count} math practice questions about {topic}.
+Create {count} math practice questions about {topic}.
 
-        Return ONLY valid JSON with this exact shape:
+Requirements:
+- Questions should be suitable for high school students.
+- Use plain text only.
+- Do NOT use LaTeX.
+- Do NOT use Markdown.
+- Do NOT use symbols like \\( \\) \\[ \\].
+- Write fractions as 3/4.
+- Write exponents as x^2.
+- Each question must have a clear numeric or algebraic answer.
 
-        {{
-            "questions":[
-                {{
-                    "question":"...",
-                    "answer":"..."
-                }}
-            ]
-        }}
-        """
+Return ONLY valid JSON:
+
+{{
+  "questions":[
+    {{
+      "question":"...",
+      "answer":"..."
+    }}
+  ]
+}}
+"""
 
         result = ask_ai(prompt)
 

@@ -10,13 +10,7 @@ Powered by Meta's Llama 3.2 model via the OpenRouter API, running through a ligh
 
 
 How to Run Locally
-Make sure you have Python 3.9 or higher installed on your machine
-Install the required dependencies by running pip install flask flask-cors python-dotenv requests
-Sign up at openrouter.ai and grab a free API key from your dashboard
-Create a file called f.env in the project root and add the line OPENROUTER_API_KEY=your_key_here
-Start the backend server by running python app.py — it will be available at http://localhost:5000
-Open index.html in any browser to start chatting with the AI tutor
-If you want to test the app without using your API key, add MOCK_REPLY=1 to your f.env file and the server will return echo responses instead
+Start the backend server by running python3 backend/server.py in the terminal and then open the forwarded address of port 5005: https://glorious-fiesta-4j9pp4r4v795c7579-5005.app.github.dev/
 
 
 Research Paper

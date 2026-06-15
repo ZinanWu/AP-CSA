@@ -1,8 +1,34 @@
 # AP-CSA
-What the app does and why
-How to run it locally
-Which research paper you used and how it influenced your code
-Each partner's primary contribution area
+AI Math Tutor
+
+
+An AI-powered chatbot designed to tutor students in math at any level
+Students can type in any math question and receive a clear, step-by-step explanation of how to solve it
+The app also generates follow-up practice problems so students can reinforce what they just learned
+Built to make personalized, on-demand math tutoring free and accessible to anyone without needing a human tutor
+Powered by Meta's Llama 3.2 model via the OpenRouter API, running through a lightweight Flask backend
+
+
+How to Run Locally
+Make sure you have Python 3.9 or higher installed on your machine
+Install the required dependencies by running pip install flask flask-cors python-dotenv requests
+Sign up at openrouter.ai and grab a free API key from your dashboard
+Create a file called f.env in the project root and add the line OPENROUTER_API_KEY=your_key_here
+Start the backend server by running python app.py — it will be available at http://localhost:5000
+Open index.html in any browser to start chatting with the AI tutor
+If you want to test the app without using your API key, add MOCK_REPLY=1 to your f.env file and the server will return echo responses instead
+
+
+Research Paper
+"Training Verifiers to Solve Math Word Problems"
+The paper explores how large language models can be trained to solve math word problems more accurately by generating and verifying step-by-step solutions rather than predicting a final answer directly. It found that breaking problems into intermediate reasoning steps significantly improves correctness and makes the model's thinking transparent and easier to follow. This directly influenced how we prompt our model, instead of asking for just the answer, we instruct it to walk through each step of the solution so students can actually understand the process. We also set the model temperature to 0.7, balancing reliable and structured explanations with enough variation to generate fresh and different practice problems each time. The paper's emphasis on verifiable, structured reasoning also guided our decision to use a model with built-in reasoning capabilities through the OpenRouter API
+
+
+Partner Contributions
+
+
+Partner 1: Designed and built the entire frontend of the application, including the HTML page structure, CSS styling and layout, and the JavaScript logic that sends user messages to the backend and displays the AI's responses in real time
+Partner 2: Developed the Flask backend server, integrated the OpenRouter API to connect the app to the Llama 3.2 language model, handled error responses and mock mode for local testing, and configured the model parameters to optimize it for math tutoring explanations
 
 Working with an AI Agent:
 Backend

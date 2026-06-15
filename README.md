@@ -21,7 +21,7 @@ If you want to test the app without using your API key, add MOCK_REPLY=1 to your
 
 Research Paper
 "Training Verifiers to Solve Math Word Problems"
-The paper explores how large language models can be trained to solve math word problems more accurately by generating and verifying step-by-step solutions rather than predicting a final answer directly. It found that breaking problems into intermediate reasoning steps significantly improves correctness and makes the model's thinking transparent and easier to follow. This directly influenced how we prompt our model, instead of asking for just the answer, we instruct it to walk through each step of the solution so students can actually understand the process. We also set the model temperature to 0.7, balancing reliable and structured explanations with enough variation to generate fresh and different practice problems each time. The paper's emphasis on verifiable, structured reasoning also guided our decision to use a model with built-in reasoning capabilities through the OpenRouter API
+The paper explores how language models can be trained to solve math problems more accurately by generating and verifying step-by-step,  rather than just predicting the final answer. It found that breaking problems down into smaller steps significantly improves accuracy and makes the model's process much easier to follow. This directly influenced how we prompt our model, instead of asking for just the answer, we instruct it to walk through each step of the solution so students like us can actually understand the process.
 
 
 Partner Contributions

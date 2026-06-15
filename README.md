@@ -1,22 +1,16 @@
 # AP-CSA
+https://drive.google.com/file/d/1qKnAwu-0ZmRIh1NDsqJ9Ow4_4XA_Cgjk/view?usp=sharing
+This is a demo of how our AI tool works.
+
 AI Math Tutor
 
-
-An AI-powered chatbot designed to tutor students in math at any level
-Students can type in any math question and receive a clear, step-by-step explanation of how to solve it
-The app also generates follow-up practice problems so students can reinforce what they just learned
-Built to make personalized, on-demand math tutoring free and accessible to anyone without needing a human tutor
-Powered by Meta's Llama 3.2 model via the OpenRouter API, running through a lightweight Flask backend
+An AI-powered chatbot designed to tutor students in math at any level. Students can type in any math question and receive a clear, step-by-step explanation of how to solve it.
+The app also generates follow-up practice problems so students can reinforce what they just learned. Built to make personalized, on-demand math tutoring free and accessible to anyone without needing a human tutor
+- Powered by Meta's Llama 3.2 model via the OpenRouter API, running through a Flask backend
 
 
 How to Run Locally
-Make sure you have Python 3.9 or higher installed on your machine
-Install the required dependencies by running pip install flask flask-cors python-dotenv requests
-Sign up at openrouter.ai and grab a free API key from your dashboard
-Create a file called f.env in the project root and add the line OPENROUTER_API_KEY=your_key_here
-Start the backend server by running python app.py — it will be available at http://localhost:5000
-Open index.html in any browser to start chatting with the AI tutor
-If you want to test the app without using your API key, add MOCK_REPLY=1 to your f.env file and the server will return echo responses instead
+Start the backend server by running python3 backend/server.py in the terminal and then open the forwarded address of port 5005: https://glorious-fiesta-4j9pp4r4v795c7579-5005.app.github.dev/
 
 
 Research Paper
